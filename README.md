@@ -1,10 +1,13 @@
-# Baek Seunghyeon
+# Hi, I’m Seunghyeon Baek 👋
 
-Computer engineering · AI systems and applied machine learning
+HKU Computer Engineering student working on AI systems and applied machine learning.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-14332B?style=flat)](https://dae9999nam.github.io/)
+
+---
 
 ## Currently building
 
-- **Wireless LLM inference** · Exploring how a shared draft model serves edge devices over a bandwidth-limited wireless link.
 - **MoE-ViT** · Testing whether learned expert routing helps detect videos from unseen generators.
 
 ## Selected public repositories
