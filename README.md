@@ -18,39 +18,12 @@ HKU Computer Engineering student working on AI systems and applied machine learn
 
 ## Tech stack
 
-<p align="center"><strong>Languages</strong></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C-345A97?logo=c&amp;logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&amp;logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Rust-934425?logo=rust&amp;logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=white" alt="TypeScript">
-</p>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=python,c,cpp,rust,ts&amp;perline=5" alt="Python, C, C++, Rust and TypeScript logos"></p>
-
-<p align="center"><strong>AI / ML</strong></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-AD3926?logo=pytorch&amp;logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/OpenCV-414BB2?logo=opencv&amp;logoColor=white" alt="OpenCV">
-</p>
-
-<p align="center"><strong>Backend / systems</strong></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FastAPI-007267?logo=fastapi&amp;logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Docker-1469A8?logo=docker&amp;logoColor=white" alt="Docker">
-</p>
-
-<p align="center"><strong>Frontend</strong></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/React-087EA4?logo=react&amp;logoColor=white" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-151515?logo=nextdotjs&amp;logoColor=white" alt="Next.js">
-</p>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-345A97?logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-934425?logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) |
+| **AI / ML** | ![PyTorch](https://img.shields.io/badge/PyTorch-AD3926?logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-414BB2?logo=opencv&logoColor=white) |
+| **Backend / systems** | ![FastAPI](https://img.shields.io/badge/FastAPI-007267?logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1469A8?logo=docker&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-087EA4?logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-151515?logo=nextdotjs&logoColor=white) |
 
 ## Contributions
 
