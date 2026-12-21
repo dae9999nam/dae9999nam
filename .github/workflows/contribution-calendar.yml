@@ -1,0 +1,31 @@
+name: Generate 3D contribution calendar
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-isocalendar
+  cancel-in-progress: false
+
+jobs:
+  isocalendar:
+    if: github.repository == 'dae9999nam/dae9999nam' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Render lowlighter isocalendar
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          user: dae9999nam
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
+          committer_branch: main
+          committer_message: "docs: refresh 3D contribution calendar"
+          filename: github-isocalendar.svg
+          output_action: commit
+          base: ""
+          plugin_isocalendar: "yes"
+          plugin_isocalendar_duration: full-year
